@@ -74,14 +74,7 @@ const products = {
                 "Stik Golf hadir dengan finishing matte yang halus dan detail. Memancarkan kesan berkelas dan profesional di atas padang rumput."
         },
 
-        {
-            name: "Training Set",
-            price: "Rp 499.000",
-            image: "reference/alat olga.jpg",
-            description:
-                "Set pakaian training yang nyaman untuk gym, workout, dan kegiatan olahraga lainnya."
-        }
-
+       
     ]
 
 };
